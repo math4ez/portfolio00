@@ -65,3 +65,7 @@ portfolio00/
 - Os links dos 4 projetos apontam para as demos hospedadas em outros repositórios do GitHub Pages — se alguma demo sair do ar, o link quebra.
 - Os textos da página misturam português ("Sobre mim") e inglês (subtítulo "Aspiring Developer & Content Creator").
 - O repositório não tem arquivo de licença, testes automatizados nem sistema de build.
+
+## Licença
+
+© 2026 Matheus Brasil. Todos os direitos reservados. Este código é disponibilizado apenas para visualização no portfólio; não é permitido copiar, usar, modificar ou redistribuir sem autorização prévia.
